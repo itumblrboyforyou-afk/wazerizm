@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>WAZER</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:monospace}
+body{
+background:url("https://i.ibb.co/GvYXz3bc/76da5f65e7714e55f6539a7262d708b1.gif") center/cover no-repeat fixed;
+color:#fff;
+overflow:hidden
+}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:0}
+#menuBtn{position:fixed;top:20px;left:20px;z-index:5;background:#000;color:#fff;border:1px solid #111;padding:10px 14px;border-radius:10px}
+#sidebar{position:fixed;top:0;left:-260px;width:260px;height:100%;background:#050505;z-index:4;padding:20px;transition:.3s}
+#sidebar.open{left:0}
+#sidebar a{display:block;margin-bottom:10px;background:#000;color:#fff;border:1px solid #111;padding:10px;text-decoration:none;text-align:center}
+.center{position:relative;z-index:2;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+h1{letter-spacing:6px}
+.firewall{position:fixed;bottom:20px;right:20px;border:1px solid #111;padding:8px 14px;z-index:3;background:#000}
+</style>
+</head>
+<body>
+
+<div class="overlay"></div>
+
+<button id="menuBtn">☰</button>
+
+<div id="sidebar">
+<a href="friends.html">DOSTLAR</a>
+<a href="contact.html">ILETISIM</a>
+<a href="dashboard.html">GRAPHİCS</a>
+</div>
+
+<div class="center">
+<h1>WAZER</h1>
+<div>TANRI SAHİT YENİLMEM !</div>
+</div>
+
+<div class="firewall">FEAR TEAM</div>
+
+<script>
+menuBtn.onclick=()=>sidebar.classList.toggle('open')
+</script>
+
+</body>
+</html>

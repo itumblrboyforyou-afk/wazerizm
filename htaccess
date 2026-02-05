@@ -1,0 +1,19 @@
+Options -Indexes
+ServerSignature Off
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{REQUEST_METHOD} ^(TRACE|DELETE|TRACK|DEBUG) [NC]
+RewriteRule .* - [F]
+RewriteCond %{REQUEST_URI} (\.php|\.phtml|\.phar|\.sh|\.cgi|\.exe|\.pl|\.py)$ [NC]
+RewriteRule .* - [F]
+</IfModule>
+
+<IfModule mod_security.c>
+SecRuleEngine On
+</IfModule>
+
+<IfModule mod_ratelimit.c>
+SetOutputFilter RATE_LIMIT
+SetEnv rate-limit 400
+</IfModule>
